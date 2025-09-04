@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "541454704710",
+    "firebase_url": "https://webrtcjavademo-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "webrtcjavademo",
+    "storage_bucket": "webrtcjavademo.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:541454704710:android:bd2d29dde2fdb2a4a96a47",
+        "android_client_info": {
+          "package_name": "in.VideoCall"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC43x9VB0WkYZZ2B7T-od9140Nmq1FfZ48"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
